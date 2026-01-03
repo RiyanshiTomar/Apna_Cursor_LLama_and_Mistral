@@ -1,0 +1,1 @@
+.container { width: 80%; margin: 40px auto; background-color: #f9f9f9; }.header h1 { font-size: 30px; color: #333; }.main section { display: flex; justify-content: center; align-items: center; height: 100vh; }.section { width: 50%; margin: 20px; background-color: #fff; border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); padding: 20px; }

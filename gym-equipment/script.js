@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded", function(){ var sections = document.querySelectorAll("section"); for (var i = 0; i < sections.length; i++) { sections[i].addEventListener("click", function(){ var currentSection = this; var nextSection = sections[ (i + 1) % sections.length ]; currentSection.classList.remove("active"); nextSection.classList.add("active"); }); } });
