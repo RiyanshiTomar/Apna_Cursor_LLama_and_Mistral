@@ -1,4 +1,4 @@
-# 🚀 Website Agent - AI-Powered Website Builder
+# Website Agent - AI-Powered Website Builder
 
 > An intelligent Node.js CLI tool that generates beautiful, modern, production-ready websites using local LLM (Ollama). Ask in plain English, get a complete website in seconds!
 
@@ -29,7 +29,7 @@
 
 ---
 
-## 📋 Prerequisites
+##  Prerequisites
 
 Before you get started, ensure you have:
 
@@ -41,7 +41,7 @@ Before you get started, ensure you have:
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone & Setup
 
@@ -86,7 +86,7 @@ Open `index.html` in your browser to view the result!
 
 ---
 
-## 💡 Usage Examples
+##  Usage Examples
 
 Try these prompts to generate different websites:
 
@@ -167,7 +167,7 @@ options: { temperature: 0.25 } // Increase for more creative outputs
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 - **readline-sync** - Interactive command-line interface
 - **fs** - File system operations (built-in)
@@ -176,7 +176,7 @@ options: { temperature: 0.25 } // Increase for more creative outputs
 
 ---
 
-## 🎨 Generated Website Features
+##  Generated Website Features
 
 All generated websites include:
 
